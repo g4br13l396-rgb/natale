@@ -1,0 +1,12 @@
+plugins { id "com.android.application" }
+android {
+    namespace "com.g4br13l.natale"
+    compileSdk 35
+    defaultConfig {
+        applicationId "com.g4br13l.natale"
+        minSdk 34
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
